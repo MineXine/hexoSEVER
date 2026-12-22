@@ -1,0 +1,6 @@
+allowBuilds:
+  '@parcel/watcher': set this to true or false
+  es5-ext: set this to true or false
+  hexo-util: set this to true or false
+  highlight.js: set this to true or false
+  ttf2woff2: set this to true or false
